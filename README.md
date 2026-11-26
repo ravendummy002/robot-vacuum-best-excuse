@@ -12,7 +12,7 @@ One line in which the robot vacuum explains why it is under the couch: it was no
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (116 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (114 characters, one line, deterministic).
 
 ---
 
